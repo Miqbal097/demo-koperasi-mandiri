@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Pinjaman · Koperasi Mandiri</title>
+  <meta name="theme-color" content="#0a4f38" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/demo.css" />
+</head>
+<body>
+
+  <span class="demo-badge">Demo Portofolio</span>
+
+  <div class="mobile-header no-print">
+    <div class="mobile-brand">
+      <img src="assets/logo.svg" alt="Logo" class="mobile-logo" />
+      <span class="mobile-title">Koperasi Mandiri</span>
+    </div>
+    <button id="mobile-menu-btn" class="mobile-menu-btn" type="button" aria-label="Buka Menu">
+      <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="4" x2="20" y1="12" y2="12"></line>
+        <line x1="4" x2="20" y1="6" y2="6"></line>
+        <line x1="4" x2="20" y1="18" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <div id="mobile-overlay" class="mobile-overlay no-print"></div>
+
+  <div class="app-shell">
+    <div class="sidebar-wrapper no-print" id="sidebar-wrapper">
+      <aside class="sidebar" id="sidebar">
+        <div class="brand">
+          <div class="brand-info">
+            <img src="assets/logo.svg" alt="Logo" class="brand-logo" />
+            <div class="brand-text">
+              Koperasi Mandiri
+              <small>Pembukuan Simpan Pinjam</small>
+            </div>
+          </div>
+          <button id="sidebar-toggle" class="sidebar-toggle-btn" type="button" aria-label="Toggle Sidebar" title="Ciutkan/Lebarkan Sidebar">
+            <svg class="toggle-icon" xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <nav>
+          <a href="dashboard.html" title="Dashboard">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="7" height="9" x="3" y="3" rx="1" />
+              <rect width="7" height="5" x="14" y="3" rx="1" />
+              <rect width="7" height="9" x="14" y="12" rx="1" />
+              <rect width="7" height="5" x="3" y="16" rx="1" />
+            </svg>
+            <span class="link-text">Dashboard</span>
+          </a>
+          <a href="anggota.html" title="Anggota">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+              <circle cx="9" cy="7" r="4" />
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+              <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+            </svg>
+            <span class="link-text">Anggota</span>
+          </a>
+          <a href="unit.html" title="Kelompok / Unit">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M20 7h-7L10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V9c0-1.1-.9-2-2-2z" />
+            </svg>
+            <span class="link-text">Kelompok / Unit</span>
+          </a>
+          <a href="transaksi.html" title="Transaksi Bulanan">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="18" height="18" x="3" y="4" rx="2" ry="2" />
+              <line x1="16" x2="16" y1="2" y2="6" />
+              <line x1="8" x2="8" y1="2" y2="6" />
+              <line x1="3" x2="21" y1="10" y2="10" />
+              <path d="m9 16 2 2 4-4" />
+            </svg>
+            <span class="link-text">Transaksi Bulanan</span>
+          </a>
+          <a href="pinjaman.html" class="active" title="Pinjaman">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="12" x2="12" y1="2" y2="22" />
+              <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+            </svg>
+            <span class="link-text">Pinjaman</span>
+          </a>
+          <a href="laporan.html" title="Laporan">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+              <polyline points="14 2 14 8 20 8" />
+              <line x1="16" x2="8" y1="13" y2="13" />
+              <line x1="16" x2="8" y1="17" y2="17" />
+              <polyline points="10 9 9 9 8 9" />
+            </svg>
+            <span class="link-text">Laporan</span>
+          </a>
+          <a href="users.html" title="Pengguna">
+            <svg class="nav-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+            </svg>
+            <span class="link-text">Pengguna</span>
+          </a>
+        </nav>
+
+        <div class="user-box">
+          <div class="user-info">
+            <div class="user-avatar" title="Rudi Hartono">R</div>
+            <div class="user-details">
+              <div class="name">Rudi Hartono</div>
+              <div class="role">admin</div>
+            </div>
+          </div>
+          <a href="login.html" class="logout-btn" title="Keluar">
+            <svg class="logout-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+              <polyline points="16 17 21 12 16 7"></polyline>
+              <line x1="21" y1="12" x2="9" y2="12"></line>
+            </svg>
+            <span class="logout-text">Keluar</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+
+    <main class="main">
+
+      <div class="page-header">
+        <div>
+          <h1>Pinjaman</h1>
+          <p class="subtitle">Lacak pinjaman anggota dan estimasi sisa angsuran</p>
+        </div>
+      </div>
+
+      <div class="filter-bar no-print">
+        <div class="field">
+          <label>Status</label>
+          <select onchange="alert('Prototipe: filter tidak aktif di demo.')">
+            <option selected>Aktif</option>
+            <option>Lunas</option>
+            <option>Semua</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card no-print">
+        <h2>Catat Pinjaman Baru</h2>
+        <form action="pinjaman.html" class="form-grid">
+          <div class="field">
+            <label for="anggota_id">Anggota</label>
+            <select id="anggota_id" name="anggota_id" required>
+              <option value="">- Pilih Anggota -</option>
+              <option>Ahmad Fauzi</option>
+              <option>Siti Rahmawati</option>
+              <option>Budi Santoso</option>
+              <option>Dewi Lestari</option>
+              <option>Nur Hasanah</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="tanggal">Tanggal Pinjaman</label>
+            <input type="date" id="tanggal" name="tanggal" required />
+          </div>
+          <div class="field">
+            <label for="jumlah_pinjaman">Jumlah Pinjaman</label>
+            <input type="number" id="jumlah_pinjaman" name="jumlah_pinjaman" min="0" step="1000" />
+          </div>
+          <div class="field">
+            <label for="tenor">Tenor (bulan)</label>
+            <input type="number" id="tenor" name="tenor" min="1" />
+          </div>
+          <div class="field" style="grid-column:1/-1">
+            <label for="catatan">Catatan</label>
+            <input type="text" id="catatan" name="catatan" />
+          </div>
+          <div class="field" style="justify-content:end">
+            <button class="btn" type="submit">Simpan Pinjaman</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Anggota</th>
+                <th>Unit</th>
+                <th>Tanggal</th>
+                <th>Jumlah Pinjaman</th>
+                <th>Angsuran Ke</th>
+                <th>Estimasi Sisa</th>
+                <th>Status</th>
+                <th class="no-print">Aksi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ahmad Fauzi</td>
+                <td>Unit A</td>
+                <td>10-02-2026</td>
+                <td class="num">Rp 5.000.000</td>
+                <td class="text-center">6</td>
+                <td class="num">Rp 2.500.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Siti Rahmawati</td>
+                <td>Unit A</td>
+                <td>05-11-2025</td>
+                <td class="num">Rp 3.000.000</td>
+                <td class="text-center">9</td>
+                <td class="num">Rp 1.050.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Dewi Lestari</td>
+                <td>Unit A</td>
+                <td>01-07-2026</td>
+                <td class="num">Rp 2.000.000</td>
+                <td class="text-center">1</td>
+                <td class="num">Rp 1.925.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Nur Hasanah</td>
+                <td>Unit B</td>
+                <td>12-08-2025</td>
+                <td class="num">Rp 4.000.000</td>
+                <td class="text-center">12</td>
+                <td class="num">Rp 200.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Fitri Handayani</td>
+                <td>Unit C</td>
+                <td>20-04-2026</td>
+                <td class="num">Rp 1.500.000</td>
+                <td class="text-center">3</td>
+                <td class="num">Rp 1.140.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Joko Prasetyo</td>
+                <td>Unit B</td>
+                <td>10-10-2025</td>
+                <td class="num">Rp 2.500.000</td>
+                <td class="text-center">10</td>
+                <td class="num">Rp 250.000</td>
+                <td><span class="badge aktif">aktif</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                  <button class="btn secondary small" type="button" onclick="alert('Prototipe: aksi tidak aktif di demo.')">Lunas</button>
+                </td>
+              </tr>
+              <tr>
+                <td>Maya Anggraini</td>
+                <td>Unit B</td>
+                <td>15-01-2025</td>
+                <td class="num">Rp 2.000.000</td>
+                <td class="text-center">18</td>
+                <td class="num">Rp 0</td>
+                <td><span class="badge lunas">lunas</span></td>
+                <td class="no-print">
+                  <a class="btn secondary small" href="pinjaman-form.html">Ubah</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+    </main>
+  </div>
+  <script src="js/sidebar.js"></script>
+</body>
+</html>

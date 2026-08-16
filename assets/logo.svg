@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 160" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f6e4f"/>
+      <stop offset="100%" stop-color="#0a4f38"/>
+    </linearGradient>
+    <linearGradient id="goldGradLogo" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Group -->
+  <g transform="translate(10, 10)">
+    <!-- Background Circle -->
+    <circle cx="70" cy="70" r="65" fill="url(#bgGradLogo)"/>
+    <!-- Ring Accent -->
+    <circle cx="70" cy="70" r="59" fill="none" stroke="url(#goldGradLogo)" stroke-width="3" opacity="0.9"/>
+    <!-- Left Leaf -->
+    <path d="M30,87 C30,59 50,34 70,59 C50,92 30,109 30,87 Z" fill="url(#goldGradLogo)"/>
+    <!-- Right Leaf -->
+    <path d="M110,87 C110,59 90,34 70,59 C90,92 110,109 110,87 Z" fill="url(#goldGradLogo)"/>
+    <!-- Central Shield -->
+    <path d="M70,28 L90,59 L90,103 C90,111 70,118 70,118 C70,118 50,111 50,103 L50,59 Z" fill="#ffffff"/>
+    <!-- Inner Cutout -->
+    <path d="M70,45 L80,64 L80,95 C80,100 70,105 70,105 C70,105 60,100 60,95 L60,64 Z" fill="#0f6e4f"/>
+    <!-- Top Diamond -->
+    <polygon points="70,17 77,24 70,31 63,24" fill="url(#goldGradLogo)"/>
+  </g>
+
+  <!-- Typography Group -->
+  <g transform="translate(165, 50)">
+    <text x="0" y="40" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="34" fill="#0a4f38" letter-spacing="1">KOPERASI</text>
+    <text x="0" y="75" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="28" fill="#d97706" letter-spacing="4">MANDIRI</text>
+  </g>
+</svg>

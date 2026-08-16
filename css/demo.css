@@ -1,0 +1,127 @@
+.demo-badge {
+  position: fixed;
+  top: 14px;
+  right: 14px;
+  z-index: 2000;
+  background: #b45309;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  text-transform: uppercase;
+}
+
+.login-page .demo-badge {
+  top: 20px;
+  right: 20px;
+}
+
+.demo-note {
+  margin-top: 18px;
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  background: #f5f7f6;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.landing {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  padding: 40px 20px;
+  color: #fff;
+}
+
+.landing-logo {
+  height: 64px;
+  width: auto;
+  margin-bottom: 14px;
+}
+
+.landing h1 {
+  font-size: 1.6rem;
+  margin: 0 0 6px;
+}
+
+.landing .tagline {
+  opacity: 0.85;
+  font-size: 0.95rem;
+  margin: 0 0 8px;
+}
+
+.landing .sub {
+  opacity: 0.7;
+  font-size: 0.8rem;
+  margin: 0 0 26px;
+}
+
+.landing-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  width: 100%;
+  max-width: 860px;
+}
+
+.landing-card {
+  background: #fff;
+  color: var(--text);
+  border-radius: 12px;
+  padding: 16px 18px;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.landing-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.28);
+  text-decoration: none;
+}
+
+.landing-card .ic {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--primary-light);
+  color: var(--primary-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.landing-card .t {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.landing-card .d {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.landing .back-link {
+  margin-top: 26px;
+  color: #fff;
+  opacity: 0.85;
+  font-size: 0.85rem;
+  text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+  .landing h1 {
+    font-size: 1.3rem;
+  }
+}
